@@ -7,7 +7,7 @@ function Footer() {
   return (
     <footer>
       <div>
-        <a href="https://github.com/bcroley" target="_blank" rel="noreferrer"><GitHubIcon/></a>
+        <a href="https://github.com/bcroley/mygrcportfolio" target="_blank" rel="noreferrer"><GitHubIcon/></a>
         <a href="https://www.linkedin.com/in/braxton-croley/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
       </div>
       <p>Braxton Croley &copy; {new Date().getFullYear()}</p>

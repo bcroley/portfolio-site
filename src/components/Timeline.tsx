@@ -35,7 +35,7 @@ function Timeline() {
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
             <h3 className="vertical-timeline-element-title">Technical Project Manager</h3>
-            <h4 className="vertical-timeline-element-subtitle">CTM</h4>
+            <h4 className="vertical-timeline-element-subtitle">SaaS Provider</h4>
             <p>
               Developed standardized compliance reporting templates and audit evidence tracking
               workflows, conducted HIPAA compliance gap assessments, and managed client-facing
@@ -49,7 +49,7 @@ function Timeline() {
             icon={<FontAwesomeIcon icon={faBriefcase} />}
           >
             <h3 className="vertical-timeline-element-title">Technical Support Engineer</h3>
-            <h4 className="vertical-timeline-element-subtitle">CTM</h4>
+            <h4 className="vertical-timeline-element-subtitle">SaaS Provider</h4>
             <p>
               Analyzed infrastructure security control data against FISMA standards and maintained
               HIPAA-aligned compliance records in alignment with NIST SP 800-53 and RMF.
