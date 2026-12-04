@@ -18,6 +18,10 @@ function Project() {
                 <a href="https://github.com/bcroley/mygrcportfolio/tree/main/grc-assessment-engine" target="_blank" rel="noreferrer"><h2>Example Clinic GRC Assessment</h2></a>
                 <p>A full assessment run of the engine against a fictional outpatient clinic scenario, mapping structured findings to verified SCF controls and HIPAA references. Demonstrates the validation gate: a mistyped control ID (PHY-03) is rejected before it can reach a report.</p>
             </div>
+            <div className="project project-span">
+                <a href="https://github.com/bcroley/data-ai-governance-playbook" target="_blank" rel="noreferrer"><h2>Data and AI Governance Playbook</h2></a>
+                <p>A document-only playbook for enterprise data and AI governance, including a RACI and decision rights model, AI use-case intake and risk tiering, standards for acceptable use and data classification, a maturity assessment, a KPI catalog, a council charter and decision log, a NIST AI RMF mapping, and a change management plan.</p>
+            </div>
         </div>
     </div>
     );

@@ -1,7 +1,7 @@
 import React from "react";
 import '@fortawesome/free-regular-svg-icons'
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faShieldHalved, faMagnifyingGlassChart, faCode } from '@fortawesome/free-solid-svg-icons';
+import { faShieldHalved, faMagnifyingGlassChart, faCode, faScaleBalanced } from '@fortawesome/free-solid-svg-icons';
 import Chip from '@mui/material/Chip';
 import '../assets/styles/Expertise.scss';
 
@@ -36,6 +36,18 @@ const labelsThird = [
     "Azure / Entra ID",
     "AWS",
     "Microsoft Purview",
+];
+
+const labelsFourth = [
+    "Responsible AI Governance",
+    "Decision Rights",
+    "Data Stewardship",
+    "Metadata Management",
+    "Data Quality",
+    "Maturity Assessment",
+    "Governance KPIs",
+    "Change Management",
+    "NIST AI RMF (mapping)",
 ];
 
 function Expertise() {
@@ -75,6 +87,18 @@ function Expertise() {
                     <div className="flex-chips">
                         <span className="chip-title">Platforms & tools:</span>
                         {labelsThird.map((label, index) => (
+                            <Chip key={index} className='chip' label={label} />
+                        ))}
+                    </div>
+                </div>
+
+                <div className="skill">
+                    <FontAwesomeIcon icon={faScaleBalanced} size="3x"/>
+                    <h3>Data and AI Governance</h3>
+                    <p>I define governance frameworks, decision rights, and stewardship practices, and I turn them into standards, intake paths, council cadences, and KPIs that a cross-functional team can run.</p>
+                    <div className="flex-chips">
+                        <span className="chip-title">Practices:</span>
+                        {labelsFourth.map((label, index) => (
                             <Chip key={index} className='chip' label={label} />
                         ))}
                     </div>
