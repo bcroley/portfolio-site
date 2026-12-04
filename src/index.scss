@@ -56,6 +56,12 @@ p, a, h1, h2, h3, h4, h5, label, button {
   }
 }
 
+#expertise,
+#history,
+#projects {
+  scroll-margin-top: 72px;
+}
+
 .container {
   margin-top: 64px;
   width: 100%;
@@ -117,6 +123,10 @@ p, a, h1, h2, h3, h4, h5, label, button {
   }
 
   .skills-container svg {
+    color: #0d1116;
+  }
+
+  .governance-container svg {
     color: #0d1116;
   }
 

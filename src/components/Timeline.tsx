@@ -23,7 +23,7 @@ function Timeline() {
             <h3 className="vertical-timeline-element-title">GRC / Privacy Consultant</h3>
             <h4 className="vertical-timeline-element-subtitle">Regulated Healthcare & Financial Services</h4>
             <p>
-              Lead PCI-DSS program development, HIPAA privacy and security compliance, multi-framework
+              Lead PCI-DSS program development, HIPAA privacy and security program support, multi-framework
               risk reporting aligned to NIST SP 800-53 and ISO 27001, and serve as primary liaison
               between control owners and auditors during external audit cycles.
             </p>
@@ -38,7 +38,7 @@ function Timeline() {
             <h4 className="vertical-timeline-element-subtitle">SaaS Provider</h4>
             <p>
               Developed standardized compliance reporting templates and audit evidence tracking
-              workflows, conducted HIPAA compliance gap assessments, and managed client-facing
+              workflows, conducted HIPAA control gap assessments, and managed client-facing
               compliance engagements across healthcare and government environments.
             </p>
           </VerticalTimelineElement>

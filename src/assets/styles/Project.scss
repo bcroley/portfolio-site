@@ -14,6 +14,14 @@
 .projects-container .projects-grid .project {
     text-align: left;
 }
+
+.projects-container .projects-grid .project-span {
+    grid-column: 1 / -1;
+}
+
+.projects-container .projects-grid .project-span p {
+    max-width: 52rem;
+}
   
 .project h2:hover {
     text-decoration: underline;

@@ -3,6 +3,7 @@ import {
   Main,
   Timeline,
   Expertise,
+  Governance,
   Project,
   Navigation,
   Footer,
@@ -31,6 +32,7 @@ function App() {
         <FadeIn transitionDuration={700}>
             <Main/>
             <Expertise/>
+            <Governance/>
             <Timeline/>
             <Project/>
         </FadeIn>

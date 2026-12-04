@@ -14,7 +14,8 @@ function Main() {
             <a href="https://www.linkedin.com/in/braxton-croley/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
           </div>
           <h1>Braxton Croley</h1>
-          <p>GRC & Technical Risk Professional</p>
+          <p>Data and AI governance, cybersecurity, and GRC.</p>
+          <p className="tagline">I build governance frameworks, decision rights, and accountability models that turn responsible AI and trusted data into day-to-day practice.</p>
 
           <div className="mobile_social_icons">
             <a href="https://github.com/bcroley/mygrcportfolio" target="_blank" rel="noreferrer"><GitHubIcon/></a>
